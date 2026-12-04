@@ -17,6 +17,23 @@ The application provides a simple and intuitive interface for monitoring financi
 - **Responsive Design:** Optimized for mobile, tablet, and desktop devices.
 - **Dark & Light Mode:** Support for both visual themes.
 
+## Screenshots
+
+### Dashboard
+![Dashboard](./public/expense1.png)
+
+### Add transaction
+![Accounts](./public/expense5.png)
+
+### Budgets
+![budgets](./public/expense2.png)
+
+### Accounts
+![Accounts](./public/expense3.png)
+![Accounts](./public/expense4.png)
+![Accounts](./public/expense6.png)
+
+
 ## 🛠 Tech Stack
 
 | Technology | Purpose |
